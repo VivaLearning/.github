@@ -1,22 +1,14 @@
-<h1 align="center">VivaLearning</h1>
-<p align="center"><em>A Vivasoft initiative</em></p>
-<h2 align="center">From knowledge to code.</h2>
-<p align="center"><strong>Learn. Build. Experiment. Share.</strong></p>
-<p align="center">AI · Cloud · Software Architecture · Microsoft Technical Training</p>
-<h3 align="center">Bello, bello, bello!</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/VivaLearning/.github/main/profile/assets/hero.svg" alt="VivaLearning — From knowledge to code. Bello, bello, bello!" width="100%"/></p>
 
----
+<p align="center">
+<a href="https://www.linkedin.com/in/patrizio-tardiolo-bonifazi-1352234/"><img src="https://raw.githubusercontent.com/VivaLearning/.github/main/profile/assets/connect.svg" alt="Let's connect on LinkedIn" width="48%"/></a>
+<a href="https://www.linkedin.com/company/10966759/"><img src="https://raw.githubusercontent.com/VivaLearning/.github/main/profile/assets/company.svg" alt="Follow Vivasoft" width="48%"/></a>
+<br/>
+<a href="https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/"><img src="https://raw.githubusercontent.com/VivaLearning/.github/main/profile/assets/newsletter.svg" alt="Join the newsletter" width="48%"/></a>
+<a href="https://www.50goldenrules.it/"><img src="https://raw.githubusercontent.com/VivaLearning/.github/main/profile/assets/discover.svg" alt="Discover 50 Golden Rules" width="48%"/></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" align="center"><br/><strong><a href="https://www.linkedin.com/in/patrizio-tardiolo-bonifazi-1352234/">↗ Let's connect</a></strong><br/>Personal LinkedIn<br/><br/></td>
-<td width="50%" align="center"><br/><strong><a href="https://www.linkedin.com/company/10966759/">↗ Follow Vivasoft</a></strong><br/>Company news and updates<br/><br/></td>
-</tr>
-<tr>
-<td align="center"><br/><strong><a href="https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/">✉ Join the newsletter</a></strong><br/>50 Golden Rules – Tech Projects<br/><br/></td>
-<td align="center"><br/><strong><a href="https://www.50goldenrules.it/">↗ Discover more</a></strong><br/>50goldenrules.it<br/><br/></td>
-</tr>
-</table>
+<p align="center"><strong>Real projects. Real code. Real learning.</strong><br/>Microsoft Certified Trainer since 2017</p>
 
 ## Explore. Learn. Build.
 
