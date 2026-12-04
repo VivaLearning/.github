@@ -1,19 +1,28 @@
-# Welcome to VivaLearning
+<h1 align="center">VivaLearning</h1>
+<p align="center"><em>A Vivasoft initiative</em></p>
+<h2 align="center">From knowledge to code.</h2>
+<p align="center"><strong>Learn. Build. Experiment. Share.</strong></p>
+<p align="center">AI · Cloud · Software Architecture · Microsoft Technical Training</p>
+<h3 align="center">Bello, bello, bello!</h3>
 
-### Learn. Build. Experiment. Share.
+---
 
-**Microsoft Certified Trainer | Software Engineering | AI & Cloud Solutions**
+<table>
+<tr>
+<td width="50%" align="center"><br/><strong><a href="https://www.linkedin.com/in/patrizio-tardiolo-bonifazi-1352234/">↗ Let's connect</a></strong><br/>Personal LinkedIn<br/><br/></td>
+<td width="50%" align="center"><br/><strong><a href="https://www.linkedin.com/company/10966759/">↗ Follow Vivasoft</a></strong><br/>Company news and updates<br/><br/></td>
+</tr>
+<tr>
+<td align="center"><br/><strong><a href="https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/">✉ Join the newsletter</a></strong><br/>50 Golden Rules – Tech Projects<br/><br/></td>
+<td align="center"><br/><strong><a href="https://www.50goldenrules.it/">↗ Discover more</a></strong><br/>50goldenrules.it<br/><br/></td>
+</tr>
+</table>
+
+## Explore. Learn. Build.
 
 VivaLearning is a technical learning initiative focused on practical implementations, software architecture, artificial intelligence and continuous professional development.
 
-Our philosophy is simple: turn theoretical knowledge into hands-on experience.
-
-**From knowledge to code.**
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/patrizio-tardiolo-bonifazi-1352234/)
-[![Subscribe](https://img.shields.io/badge/Subscribe-50_Golden_Rules-198754?style=for-the-badge)](https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/)
-
-[Explore all projects](https://github.com/orgs/VivaLearning/repositories) · Enjoy a project? Give it a ⭐!
+**[Explore all repositories](https://github.com/orgs/VivaLearning/repositories)** · Found something useful? Give the project a ⭐.
 
 ---
 
