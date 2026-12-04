@@ -8,6 +8,13 @@ VivaLearning is a technical learning initiative focused on practical implementat
 
 Our philosophy is simple: turn theoretical knowledge into hands-on experience.
 
+**From knowledge to code.**
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/patrizio-tardiolo-bonifazi-1352234/)
+[![Subscribe](https://img.shields.io/badge/Subscribe-50_Golden_Rules-198754?style=for-the-badge)](https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/)
+
+[Explore all projects](https://github.com/orgs/VivaLearning/repositories) · Enjoy a project? Give it a ⭐!
+
 ---
 
 ## Featured Projects
@@ -78,6 +85,12 @@ Passionate about technology, innovation, knowledge sharing and lifelong learning
 *Every new technology is an opportunity to ask better questions, experiment and develop new skills.*
 
 **Keep learning. Keep experimenting. Keep evolving.**
+
+## Never stop learning
+
+Discover practical technical insights and new projects in [50 Golden Rules – Tech Projects](https://www.linkedin.com/newsletters/50-golden-rules-tech-projects-7482831835366916098/).
+
+**Bello, bello, bello!**
 
 © 2026 VivaLearning | Vivasoft S.R.L.
 
